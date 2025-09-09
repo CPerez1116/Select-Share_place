@@ -1,0 +1,19 @@
+html {
+  font-family: sans-serif; /* Clean default font for readability */
+}
+
+#map {
+  width: 90%; /* Take up most of the page width */
+  height: 20rem; /* Fixed height for the map container */
+  border: 1px solid #ccc; /* Light gray border */
+  margin: 2rem auto; /* Center horizontally with margin */
+  display: flex; /* Flexbox for content alignment */
+  justify-content: center; /* Center content horizontally */
+  align-items: center; /* Center content vertically */
+  text-align: center; /* Center text inside */
+}
+
+form {
+  text-align: center; /* Center form content */
+  margin: 2rem auto; /* Spacing around the form */
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Ensures the layout adapts to different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Makes sure IE uses the latest rendering engine -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Understanding TypeScript</title>
+
+    <!-- Google Maps JavaScript API (async load with your API key) -->
+    <script
+      async
+      src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&loading=async"
+    ></script>
+
+    <!-- Compiled bundle.js from TypeScript code (bundled with Webpack or similar) -->
+    <script src="dist/bundle.js" defer></script>
+
+    <!-- Custom CSS styling -->
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <!-- Map container -->
+    <div id="map">
+      <p>Please enter an address!</p>
+      <!-- Address input form -->
+      <form>
+        <input type="text" id="address" />
+        <button type="submit">SEARCH ADDRESS</button>
+      </form>
+    </div>
+  </body>
+</html>
